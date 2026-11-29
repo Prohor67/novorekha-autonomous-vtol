@@ -34,9 +34,9 @@ The system design combines a Pixhawk flight controller, GPS navigation, MAVLink 
 ## Gallery
 
 <p align="center">
-  <img src="assets/images/Drone_01.jpg" alt="NovoRekha V1 aircraft photograph 1" width="48%">
-  <img src="assets/images/Drone_02.jpg" alt="NovoRekha V1 aircraft photograph 2" width="48%">
-  <img src="assets/images/Drone_03.jpg" alt="NovoRekha V1 aircraft photograph 2" width="48%">
+  <img src="assets/images/Drone_01.jpeg" alt="NovoRekha V1 aircraft photograph 1" width="48%">
+  <img src="assets/images/Drone_02.jpeg" alt="NovoRekha V1 aircraft photograph 2" width="48%">
+  <img src="assets/images/Drone_03.png" alt="NovoRekha V1 aircraft photograph 3" width="48%">
 </p>
 <p align="center">
   <em>NovoRekha V1 — aircraft photographs</em>
