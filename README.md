@@ -45,7 +45,7 @@ The system design combines a Pixhawk flight controller, GPS navigation, MAVLink 
 ## System Diagrams
 
 <p align="center">
-  <img src="assets/diagrams/Workflow.png" alt="Mission workflow diagram" width="85%">
+  <img src="assets/diagrams/Workflow_Diragram.png" alt="Mission workflow diagram" width="85%">
   <br>
   <em>Figure 1 — Mission workflow</em>
 </p>
