@@ -1,4 +1,3 @@
-```markdown
 # NovoRekha V1 — Reconfigurable Autonomous VTOL UAV
 
 **A hybrid VTOL UAV concept for GPS-based autonomous navigation and ArUco-assisted precision landing.**
@@ -325,13 +324,12 @@ Department of Computer Science and Engineering, BRAC University
 
 > **Note:** The report's contribution table contains an apparent ID typo for Md. Abid Ali. The team member list on the cover page identifies his ID as `22299505`; verify the final details with the team before publishing personal identifiers.
 
----
+
 
 ## 13. Repository Structure
 
 A suggested structure for this GitHub repository:
 
-```text
 novorekha-autonomous-vtol/
 │
 ├── README.md
@@ -373,7 +371,6 @@ novorekha-autonomous-vtol/
 
 * Anderson, J. D., Jr. (2017). *Fundamentals of Aerodynamics* (6th ed.). McGraw-Hill Education.
 
----
 
 ## Disclaimer
 
@@ -383,6 +380,3 @@ NovoRekha V1 is an academic robotics project. The navigation, landing, and deliv
 
 Developed by **Group 03** as part of **CSE461: Introduction to Robotics**, Department of Computer Science and Engineering, BRAC University.
 
-```
-
-```
